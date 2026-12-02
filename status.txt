@@ -1,0 +1,40 @@
+08:43:25 budget (App token, limit 15000): core 14612, graphql 9952, queue 39306, busy 54/54
+08:43:25 review disk: 25056 MB free, checkout budget 56
+08:43:25 budget pace: 16 calls/min, 43 min to reset, slots allowed 54
+08:43:40 budget (App token, limit 15000): core 14607, graphql 9952, queue 39307, busy 54/54
+08:43:40 review disk: 25027 MB free, checkout budget 56
+08:43:40 budget pace: 17 calls/min, 43 min to reset, slots allowed 54
+08:43:55 budget (App token, limit 15000): core 14604, graphql 9952, queue 39307, busy 54/54
+08:43:55 review disk: 25027 MB free, checkout budget 56
+08:43:55 budget pace: 15 calls/min, 43 min to reset, slots allowed 54
+08:44:10 budget (App token, limit 15000): core 14603, graphql 9952, queue 39307, busy 54/54
+08:44:10 review disk: 25026 MB free, checkout budget 56
+08:44:11 budget pace: 11 calls/min, 42 min to reset, slots allowed 54
+08:44:26 budget (App token, limit 15000): core 14601, graphql 9952, queue 39307, busy 54/54
+08:44:26 review disk: 25026 MB free, checkout budget 56
+08:44:26 budget pace: 9 calls/min, 42 min to reset, slots allowed 54
+08:44:40 budget (App token, limit 15000): core 14592, graphql 9952, queue 39307, busy 54/54
+08:44:41 review disk: 25044 MB free, checkout budget 56
+08:44:41 budget pace: 18 calls/min, 42 min to reset, slots allowed 54
+08:44:56 budget (App token, limit 15000): core 14540, graphql 9949, queue 39282, busy 54/54
+08:44:56 review disk: 25019 MB free, checkout budget 56
+08:44:56 budget pace: 77 calls/min, 42 min to reset, slots allowed 54
+08:45:12 budget (App token, limit 15000): core 14496, graphql 9944, queue 39282, busy 54/54
+08:45:12 review disk: 24809 MB free, checkout budget 56
+08:45:12 budget pace: 110 calls/min, 41 min to reset, slots allowed 54
+08:45:18 writer head: use #132610 matched=yes ms=597
+08:45:24 writer head: use #132660 matched=yes ms=356
+08:45:25 budget (App token, limit 15000): core 14489, graphql 9943, queue 39222, busy 54/54
+08:45:26 review disk: 24666 MB free, checkout budget 56
+08:45:26 budget pace: 83 calls/min, 41 min to reset, slots allowed 54
+08:45:26 writer head: use #132662 matched=no ms=3178
+08:45:30 writer head: use #132674 matched=no ms=3046
+08:45:30 writer head: use #132632 matched=no ms=3076
+08:45:30 writer head: use #132656 matched=no ms=3064
+08:45:30 writer head: use #132666 matched=no ms=3046
+08:45:30 writer head: use #132673 matched=no ms=3050
+08:45:30 writer head: use #132667 matched=no ms=3050
+08:45:30 writer head: use #132672 matched=no ms=3040
+08:45:30 writer head: use #132657 matched=no ms=3047
+08:45:40 writer head: use #132678 matched=no ms=2383
+credit retries: 10 attempted, 0 acknowledged, 0/10 batched inputs in this group
